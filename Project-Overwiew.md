@@ -39,15 +39,9 @@ Several open source components are included in the image, such as __OpenSSH__ fo
 
 The device software relies on __Linux kernel interfaces and headers__ to interact with hardware components such as GPIOs and I2C devices.  
 Additionally, __Mender__ is integrated as an open source solution to provide Over-The-Air (OTA) software update capabilities.
-# Previously Discussed Content
-This project builds upon topics previously covered in the course. It applies concepts related to building embedded Linux systems using the Yocto Project, as well as Linux system programming techniques, socket programming and multithreading. OTA software update mechanisms are also used.
-# New Content
-Although OTA software update mechanisms have been previously discussed at a theoretical level, this project introduces their practical application with Mender.
-# Shared Material
-N/A
+
 # Source Code Organization
 Yocto Repository will be hosted at [Yocto Repository](https://github.com/flopezb03/aesd-final-project-yocto)
 
 Device Applications Repository will be hosted in in a repository at [Apps Repository](https://github.com/flopezb03/aesd-final-project-apps)
-# Schedule Page
-[Project Schedule](https://github.com/users/flopezb03/projects/1/views/1?groupedBy%5BcolumnId%5D=252021242)
+
