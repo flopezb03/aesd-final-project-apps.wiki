@@ -45,3 +45,21 @@ Yocto Repository will be hosted at [Yocto Repository](https://github.com/flopezb
 
 Device Applications Repository will be hosted in in a repository at [Apps Repository](https://github.com/flopezb03/aesd-final-project-apps)
 
+# References
+- https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki
+- https://docs.yoctoproject.org/4.0.32/overview-manual/index.html
+- https://learning.oreilly.com/library/view/mastering-embedded-linux/9781789530384/
+- https://meta-raspberrypi.readthedocs.io/en/latest/index.html
+- https://docs.mender.io/
+- https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/I2C-Implementation-in-Python
+- https://learn.sparkfun.com/tutorials/i2c#protocol
+- https://cdn-shop.adafruit.com/datasheets/BST-BMP280-DS001-11.pdf
+- https://kevinboone.me/pi-lcd.html
+- https://github.com/kevinboone/lcd8547/blob/main/src/lcd8574.c
+- https://cdn.sparkfun.com/assets/9/5/f/7/b/HD44780.pdf
+- https://www.nxp.com/docs/en/data-sheet/PCF8574_PCF8574A.pdf
+- https://embetronicx.com/tutorials/linux/device-drivers/gpio-driver-basic-using-raspberry-pi/
+- https://sergioprado.blog/new-linux-kernel-gpio-user-space-interface/
+- https://www.codequoi.com/en/sockets-and-network-programming-in-c/
+- https://man7.org/linux/man-pages/man7/unix.7.html
+- https://www.educative.io/answers/unix-socket-programming-in-c
